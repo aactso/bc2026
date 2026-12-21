@@ -15,6 +15,9 @@ bcch/     Banco Central de Chile
   comunicados/   8 comunicados de Reunión de Política Monetaria (RPM)
   minutas/       8 minutas de RPM (incluye la de diciembre de 2025, publicada en enero de 2026)
   indice_bcch_2026.csv
+
+datos/
+  Futuros_Peso_FUENTE.xlsx   Posiciones no comerciales en futuros del peso y del euro en el CME (número de contratos) y tipo de cambio, semanal
 ```
 
 Los archivos se nombran `AAAA-MM-DD_descripcion.pdf`. En el Banco de la República la fecha es la de publicación. En el Banco Central de Chile es la fecha de la reunión. Cada índice CSV tiene la fecha, el tipo de documento, la ruta del archivo y la URL original.
