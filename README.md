@@ -16,6 +16,9 @@ bcch/     Banco Central de Chile
   minutas/       8 minutas de RPM (incluye la de diciembre de 2025, publicada en enero de 2026)
   indice_bcch_2026.csv
 
+banxico/   Banco de México
+  minutas3.py    descarga y procesa las minutas de Banxico y arma la lámina "Panel de seguimiento" (PDF 2×2)
+
 datos/
   Futuros_Peso_FUENTE.xlsx   Posiciones no comerciales en futuros del peso y del euro en el CME (número de contratos) y tipo de cambio, semanal
   Posicionamiento_especulativo_peso_-_16_dic_2026.pptx   Lámina sobre el posicionamiento especulativo en el peso mexicano al 16 de diciembre de 2026
@@ -35,3 +38,21 @@ Los archivos se nombran `AAAA-MM-DD_descripcion.pdf`. En el Banco de la Repúbli
 - Banco Central de Chile: https://www.bcentral.cl/es/areas/politica-monetaria/reunion-de-politica-monetaria-rpm/documentacion-rpm
 
 Pendientes al 20 de diciembre de 2026: las minutas de la reunión de diciembre de ambos bancos.
+
+## Panel de seguimiento de Banxico
+
+`banxico/minutas3.py` lee las minutas de política monetaria de Banxico y genera la lámina `00_resumen_bdem.pdf`. Busca los PDF en `banxico/datos/pdf/` y guarda los resultados en `banxico/datos/salida/`.
+
+```
+python banxico/minutas3.py                      # procesa los PDF y genera las gráficas
+python banxico/minutas3.py todo --desde 2024    # además descarga las minutas del sitio de Banxico
+```
+
+La variable `PANEL`, al inicio del archivo, elige la lámina:
+
+- `"posturas"`: decisiones y votos, postura por miembro, voz oficial y temas por miembro.
+- `"consenso"`: decisiones y votos, división de la Junta, consenso por tema y balance de riesgos.
+
+El primer comentario de la sección de Política Monetaria se asigna siempre a la gobernadora; los demás miembros se asignan por posición, salvo que se llene `POSICIONES_MANUALES` con una minuta semilla.
+
+Requiere: `pymupdf`, `requests`, `beautifulsoup4`, `pandas`, `openpyxl`, `numpy`, `scipy`, `scikit-learn` y `matplotlib`.
