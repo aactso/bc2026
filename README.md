@@ -19,6 +19,9 @@ bcch/     Banco Central de Chile
 banxico/   Banco de México
   minutas3.py    descarga y procesa las minutas de Banxico y arma la lámina "Panel de seguimiento" (PDF 2×2)
 
+fed/       Reserva Federal (FOMC)
+  fomc_minutas.py   descarga las minutas del FOMC, mide el tono por tema y genera la lámina "Panorama de la Reserva Federal"
+
 datos/
   Futuros_Peso_FUENTE.xlsx   Posiciones no comerciales en futuros del peso y del euro en el CME (número de contratos) y tipo de cambio, semanal
   Posicionamiento_especulativo_peso_-_16_dic_2026.pptx   Lámina sobre el posicionamiento especulativo en el peso mexicano al 16 de diciembre de 2026
@@ -56,3 +59,18 @@ La variable `PANEL`, al inicio del archivo, elige la lámina:
 El primer comentario de la sección de Política Monetaria se asigna siempre a la gobernadora; los demás miembros se asignan por posición, salvo que se llene `POSICIONES_MANUALES` con una minuta semilla.
 
 Requiere: `pymupdf`, `requests`, `beautifulsoup4`, `pandas`, `openpyxl`, `numpy`, `scipy`, `scikit-learn` y `matplotlib`.
+
+## Panorama de la Reserva Federal
+
+`fed/fomc_minutas.py` descarga las minutas del FOMC en HTML, las divide por sección (staff, participantes, acciones de política) y clasifica cada cláusula por tema (inflación, mercado laboral, actividad, estabilidad financiera y política monetaria). Usa los cuantificadores de la Fed ("a few", "several", "most"...) para estimar qué proporción del comité sostiene cada postura. Por defecto procesa 2025 y 2026.
+
+```
+python fed/fomc_minutas.py                      # descarga y procesa 2025 y 2026
+python fed/fomc_minutas.py --anio 2026          # uno o varios años
+python fed/fomc_minutas.py --solo-local         # usa los HTML ya descargados en minutas_html/
+python fed/fomc_minutas.py --desde-excel salida_fomc/comparativo_minutas_fomc.xlsx   # regenera sin descargar
+```
+
+Genera en `salida_fomc/` un Excel (decisiones, índice por tema, posturas, oraciones con evidencia), CSV, un HTML con los cambios palabra por palabra entre comunicados y ocho PNG: la lámina resumen (tasa y disidentes, balance de posturas, motores de la narrativa, inflación vs tono), el mapa de calor por tema, datos vs tono, balance de riesgos del staff, motores de la narrativa y el lenguaje del comunicado. Los hitos anotados, las frases del comunicado y los motores se editan en `HITOS`, `FRASES_COMUNICADO` y `MOTORES`.
+
+Requiere: `requests`, `beautifulsoup4`, `pandas`, `matplotlib` y `openpyxl` (opcional: `anthropic` para `--llm`).
