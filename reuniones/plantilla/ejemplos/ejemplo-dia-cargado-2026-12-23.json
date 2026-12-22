@@ -1,0 +1,315 @@
+{
+  "fecha": "2026-12-23",
+  "etiqueta": "EJEMPLO DE FORMATO · DÍA CON CARGA ALTA · CIFRAS OBSERVADAS POR PUBLICAR",
+  "mensaje": "[Una línea con la idea central del día: qué cambió en la lectura de inflación y crecimiento.]",
+  "publicaciones": [
+    {
+      "grupo": "México"
+    },
+    {
+      "indicador": "Inflación general (INPC), quincenal",
+      "periodo": "1a qna dic",
+      "observado": null,
+      "estimado": "0.33%",
+      "anterior": "0.09%",
+      "anterior_nota": "2a qna nov"
+    },
+    {
+      "indicador": "IGAE, variación mensual",
+      "periodo": "Oct",
+      "observado": null,
+      "estimado": "n.d.",
+      "anterior": "-0.67%",
+      "anterior_nota": "sep"
+    },
+    {
+      "indicador": "Balanza comercial",
+      "periodo": "Nov",
+      "observado": null,
+      "estimado": "n.d.",
+      "anterior": "298.2 mdd"
+    },
+    {
+      "grupo": "Estados Unidos"
+    },
+    {
+      "indicador": "PIB, 3a estimación (anualizado)",
+      "periodo": "3T26",
+      "observado": null,
+      "estimado": "4.3%",
+      "anterior": "4.3% (2a est.)"
+    },
+    {
+      "indicador": "Inflación del gasto de consumo (PCE), m/m",
+      "periodo": "Nov",
+      "observado": null,
+      "estimado": "0.0%",
+      "anterior": "0.3%"
+    },
+    {
+      "indicador": "Ingreso personal, m/m",
+      "periodo": "Nov",
+      "observado": null,
+      "estimado": "0.3%",
+      "anterior": "0.7%"
+    },
+    {
+      "indicador": "Gasto personal, m/m",
+      "periodo": "Nov",
+      "observado": null,
+      "estimado": "0.3%",
+      "anterior": "0.3%"
+    },
+    {
+      "indicador": "Demanda de bienes duraderos, m/m",
+      "periodo": "Nov",
+      "observado": null,
+      "estimado": "-0.70%",
+      "anterior": "0.20%"
+    },
+    {
+      "indicador": "Solicitudes de seguro de desempleo",
+      "periodo": "19 dic",
+      "observado": null,
+      "estimado": "190 mil",
+      "anterior": "181 mil"
+    },
+    {
+      "indicador": "Solicitudes hipotecarias (MBA)",
+      "periodo": "18 dic",
+      "observado": null,
+      "estimado": "n.d.",
+      "anterior": "-0.9%"
+    },
+    {
+      "indicador": "Venta de casas nuevas (anualizada)",
+      "periodo": "Nov",
+      "observado": null,
+      "estimado": "650 mil",
+      "anterior": "701 mil"
+    }
+  ],
+  "temas": [
+    {
+      "nombre": "Inflación",
+      "subtitulo": "INPC 1a quincena de diciembre · PCE noviembre",
+      "pendiente": true,
+      "indicadores": [
+        {
+          "titulo": "México | INPC, 1a quincena de diciembre",
+          "pendiente": true,
+          "texto": "[Hasta 60 palabras: cifra, variaciones quincenal y anual, sorpresa en pp o pb y componentes que explican el resultado.]"
+        },
+        {
+          "titulo": "EE.UU. | Inflación PCE, noviembre",
+          "pendiente": true,
+          "texto": "[Hasta 60 palabras.]"
+        }
+      ],
+      "interpretacion": "[Unas 100 palabras sin cifras: señal o ruido, presiones subyacentes, bienes y servicios, implicaciones para Banxico y la Fed.]",
+      "correlaciones": {
+        "filas": [
+          {
+            "indicador": "México | INPC general, var. quincenal",
+            "variables": [
+              {
+                "nombre": "INPC subyacente, var. quincenal",
+                "r": null,
+                "texto_nd": "por calcular"
+              },
+              {
+                "nombre": "Tasa objetivo Banxico, cambio mensual",
+                "r": null,
+                "texto_nd": "por calcular"
+              },
+              {
+                "nombre": "IGAE, var. mensual",
+                "r": null,
+                "texto_nd": "por calcular"
+              }
+            ]
+          },
+          {
+            "indicador": "EE.UU. | PCE, var. mensual",
+            "variables": [
+              {
+                "nombre": "PCE subyacente, var. mensual",
+                "r": null,
+                "texto_nd": "por calcular"
+              },
+              {
+                "nombre": "CPI subyacente, var. mensual",
+                "r": null,
+                "texto_nd": "por calcular"
+              },
+              {
+                "nombre": "Tasa de fondos federales, cambio mensual",
+                "r": null,
+                "texto_nd": "por calcular"
+              },
+              {
+                "nombre": "Bono del Tesoro 2 años, cambio mensual",
+                "r": null,
+                "texto_nd": "por calcular"
+              }
+            ]
+          }
+        ],
+        "nota": "Correlación de Pearson de variaciones, dic-2021 a nov-2026 (frecuencia mensual; quincenal convertida a mensual). Fuente: Valmex con información de INEGI, Banxico, BEA, BLS y Reserva Federal."
+      }
+    },
+    {
+      "nombre": "Actividad",
+      "subtitulo": "PIB 3T26 · IGAE octubre · bienes duraderos · casas nuevas",
+      "pendiente": true,
+      "indicadores": [
+        {
+          "titulo": "EE.UU. | PIB 3T26, tercera estimación",
+          "pendiente": true,
+          "texto": "[Hasta 60 palabras.]"
+        },
+        {
+          "titulo": "México | IGAE, octubre",
+          "pendiente": true,
+          "texto": "[Hasta 60 palabras.]"
+        }
+      ],
+      "interpretacion": "[Unas 100 palabras sin cifras: fortaleza o debilidad y sectores que impulsan o frenan.]",
+      "correlaciones": {
+        "filas": [
+          {
+            "indicador": "EE.UU. | PIB real, var. trim. anualizada",
+            "variables": [
+              {
+                "nombre": "Consumo real, var. trimestral",
+                "r": null,
+                "texto_nd": "por calcular"
+              },
+              {
+                "nombre": "Nómina no agrícola, var. trimestral",
+                "r": null,
+                "texto_nd": "por calcular"
+              },
+              {
+                "nombre": "Bono del Tesoro 2 años, cambio trimestral",
+                "r": null,
+                "texto_nd": "por calcular"
+              }
+            ]
+          },
+          {
+            "indicador": "México | IGAE, var. mensual",
+            "variables": [
+              {
+                "nombre": "PIB, var. trimestral",
+                "r": null,
+                "texto_nd": "por calcular"
+              },
+              {
+                "nombre": "INPC subyacente, var. anual",
+                "r": null,
+                "texto_nd": "por calcular"
+              },
+              {
+                "nombre": "Tasa objetivo Banxico, cambio mensual",
+                "r": null,
+                "texto_nd": "por calcular"
+              }
+            ]
+          }
+        ],
+        "nota": "Correlación de Pearson de variaciones, dic-2021 a nov-2026 (frecuencia mensual; quincenal convertida a mensual). Fuente: Valmex con información de INEGI, Banxico, BEA, BLS y Reserva Federal."
+      }
+    },
+    {
+      "nombre": "Empleo e ingreso",
+      "subtitulo": "Solicitudes de desempleo · ingreso y gasto personal",
+      "pendiente": true,
+      "indicadores": [
+        {
+          "titulo": "EE.UU. | Solicitudes de seguro de desempleo, semana al 19 de diciembre",
+          "pendiente": true,
+          "texto": "[Hasta 60 palabras.]"
+        }
+      ],
+      "interpretacion": "[Unas 100 palabras sin cifras.]",
+      "correlaciones": {
+        "filas": [
+          {
+            "indicador": "EE.UU. | Solicitudes de desempleo, promedio mensual",
+            "variables": [
+              {
+                "nombre": "Nómina no agrícola, var. mensual",
+                "r": null,
+                "texto_nd": "por calcular"
+              },
+              {
+                "nombre": "Tasa de desempleo, cambio mensual",
+                "r": null,
+                "texto_nd": "por calcular"
+              },
+              {
+                "nombre": "Bono del Tesoro 2 años, cambio mensual",
+                "r": null,
+                "texto_nd": "por calcular"
+              }
+            ]
+          }
+        ],
+        "nota": "Correlación de Pearson de variaciones, dic-2021 a nov-2026 (frecuencia mensual; quincenal convertida a mensual). Fuente: Valmex con información de INEGI, Banxico, BEA, BLS y Reserva Federal."
+      }
+    },
+    {
+      "nombre": "Sector externo",
+      "subtitulo": "Balanza comercial de noviembre",
+      "pendiente": true,
+      "indicadores": [
+        {
+          "titulo": "México | Balanza comercial, noviembre",
+          "pendiente": true,
+          "texto": "[Hasta 60 palabras.]"
+        }
+      ],
+      "interpretacion": "[Unas 100 palabras sin cifras.]",
+      "correlaciones": {
+        "filas": [
+          {
+            "indicador": "México | Balanza comercial, saldo mensual",
+            "variables": [
+              {
+                "nombre": "IGAE, var. mensual",
+                "r": null,
+                "texto_nd": "por calcular"
+              },
+              {
+                "nombre": "Tipo de cambio FIX, var. mensual",
+                "r": null,
+                "texto_nd": "por calcular"
+              }
+            ]
+          }
+        ],
+        "nota": "Correlación de Pearson de variaciones, dic-2021 a nov-2026 (frecuencia mensual; quincenal convertida a mensual). Fuente: Valmex con información de INEGI, Banxico, BEA, BLS y Reserva Federal."
+      }
+    }
+  ],
+  "siguiente": {
+    "titulo": "Lo que sigue: jueves 24 de diciembre",
+    "publicaciones": [
+      {
+        "pais": "México",
+        "indicador": "Tasa de desempleo (ENOE)",
+        "periodo": "Nov",
+        "anterior": "2.97%",
+        "anterior_nota": "oct",
+        "estimado": "n.d.",
+        "hora": "6:00"
+      }
+    ]
+  },
+  "reunion": {
+    "hora": "10:00 h",
+    "nota": "INEGI publica a las 6:00 h, EE.UU. a las 7:30 h y venta de casas nuevas a las 9:00 h (hora CDMX)."
+  },
+  "fuente": "Fuente: Valmex con información de INEGI, BEA, Census Bureau, Departamento del Trabajo, MBA y calendario semanal Valmex."
+}

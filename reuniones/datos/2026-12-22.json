@@ -1,0 +1,210 @@
+{
+  "fecha": "2026-12-22",
+  "mensaje": "La confianza del consumidor en EE.UU. cayó más de lo esperado, arrastrada por la percepción del empleo, mientras que la manufactura de Richmond se mantuvo estable.",
+  "publicaciones": [
+    {
+      "pais": "EE.UU.",
+      "indicador": "Confianza del consumidor, The Conference Board",
+      "periodo": "Dic",
+      "observado": "92.2",
+      "estimado": "101.5",
+      "anterior": "102.4",
+      "anterior_nota": "rev. desde 103.3",
+      "sorpresa": "-9.3 pts"
+    },
+    {
+      "pais": "EE.UU.",
+      "indicador": "Índice regional de manufacturas, Fed de Richmond",
+      "periodo": "Dic",
+      "observado": "4",
+      "estimado": "4",
+      "anterior": "3",
+      "sorpresa": "0 pts"
+    },
+    {
+      "pais": "México",
+      "indicador": "Reservas internacionales (Banxico)",
+      "periodo": "18 dic",
+      "observado": "256,235.6 mdd",
+      "estimado": "n.d.",
+      "anterior": "256,644 mdd",
+      "anterior_nota": "11 dic",
+      "sorpresa": "—"
+    }
+  ],
+  "temas": [
+    {
+      "nombre": "Estados Unidos",
+      "subtitulo": "Confianza del consumidor · Manufacturas Fed de Richmond",
+      "indicadores": [
+        {
+          "titulo": "EE.UU. | Confianza del consumidor (Conference Board), diciembre",
+          "texto": "El índice se ubicó en 92.2 en diciembre, 9.3 pts por debajo de la estimación y 10.2 pts menos que en noviembre (102.4). Las expectativas cayeron a 73.8 y la situación actual a 119.9; el diferencial entre empleos abundantes y difíciles de conseguir se redujo 6.3 pp, a +5.9%. La inflación esperada a 12 meses bajó a 5.4%."
+        },
+        {
+          "titulo": "EE.UU. | Manufacturas Fed de Richmond, diciembre",
+          "texto": "El índice compuesto subió a 4 desde 3, en línea con la estimación. Los envíos avanzaron a 7 (desde 2) y el empleo a 10 (desde 6), mientras que los nuevos pedidos pasaron a -3 (desde 2). La expectativa de empleo aumentó a 18 y el crecimiento de los precios pagados se moderó."
+        }
+      ],
+      "interpretacion": "El deterioro de la confianza fue amplio y mayor al anticipado: retrocedieron tanto la valoración de la situación actual como las expectativas, con la percepción del mercado laboral como principal factor, en línea con otras señales de moderación gradual del empleo. La encuesta de Richmond mostró, en contraste, una manufactura regional estable y con mejores perspectivas, aunque la caída de los pedidos sugiere una demanda todavía débil. La confianza anticipa el gasto con mucho ruido, por lo que el dato no implica una contracción inminente del consumo, pero refuerza un escenario de enfriamiento que da a la Fed margen para mantener una postura cautelosa; las expectativas de inflación elevadas siguen siendo el principal contrapeso.",
+      "correlaciones": {
+        "filas": [
+          {
+            "indicador": "Confianza Conference Board",
+            "variables": [
+              {
+                "nombre": "Consumo real, var. mensual",
+                "r": null
+              },
+              {
+                "nombre": "Nómina no agrícola, var. mensual",
+                "r": null
+              },
+              {
+                "nombre": "Bono del Tesoro 2 años, cambio mensual",
+                "r": null
+              }
+            ]
+          },
+          {
+            "indicador": "Manufacturas Fed Richmond",
+            "variables": [
+              {
+                "nombre": "Producción industrial, var. mensual",
+                "r": null
+              },
+              {
+                "nombre": "Nómina no agrícola, var. mensual",
+                "r": null
+              }
+            ]
+          }
+        ],
+        "nota": "n.d.: correlaciones no calculadas hoy; las series oficiales completas no estuvieron disponibles desde este entorno. No se estima ninguna cifra."
+      }
+    },
+    {
+      "nombre": "México",
+      "subtitulo": "Reservas internacionales",
+      "indicadores": [
+        {
+          "titulo": "México | Reservas internacionales, semana al 18 de diciembre",
+          "texto": "Las reservas internacionales cerraron en 256,235.6 mdd, una disminución semanal de 408.4 mdd frente al saldo de 256,644 mdd del 11 de diciembre. Pendiente: el desglose de los factores de la variación, que se incorporará al revisar el boletín semanal de Banxico."
+        }
+      ],
+      "interpretacion": "La variación semanal es acotada en relación con el saldo y no modifica la holgura de la posición externa del país. Este tipo de movimientos suele reflejar cambios en la valuación de los activos internacionales y operaciones del Gobierno Federal, más que una señal de presión cambiaria; el desglose del boletín permitirá confirmarlo. Para Banxico, que mantuvo su tasa objetivo sin cambio la semana pasada, el dato no altera la lectura de estabilidad del mercado cambiario.",
+      "correlaciones": {
+        "filas": [
+          {
+            "indicador": "Reservas internacionales, var. mensual",
+            "variables": [
+              {
+                "nombre": "Tipo de cambio FIX, var. mensual",
+                "r": null
+              },
+              {
+                "nombre": "Tasa objetivo Banxico, cambio mensual",
+                "r": null
+              }
+            ]
+          }
+        ],
+        "nota": "n.d.: correlaciones no calculadas hoy. No se estima ninguna cifra."
+      }
+    }
+  ],
+  "siguiente": {
+    "titulo": "Lo que sigue: miércoles 23 de diciembre",
+    "publicaciones": [
+      {
+        "pais": "México",
+        "indicador": "Inflación general (INPC), 1a quincena",
+        "periodo": "1a qna dic",
+        "anterior": "0.09%",
+        "anterior_nota": "2a qna nov",
+        "estimado": "0.33%",
+        "hora": "6:00"
+      },
+      {
+        "pais": "México",
+        "indicador": "IGAE, variación mensual",
+        "periodo": "Oct",
+        "anterior": "-0.67%",
+        "anterior_nota": "sep",
+        "estimado": "n.d.",
+        "hora": "6:00"
+      },
+      {
+        "pais": "México",
+        "indicador": "Balanza comercial",
+        "periodo": "Nov",
+        "anterior": "298.2 mdd",
+        "estimado": "n.d.",
+        "hora": "6:00"
+      },
+      {
+        "pais": "EE.UU.",
+        "indicador": "Solicitudes hipotecarias (MBA)",
+        "periodo": "18 dic",
+        "anterior": "-0.9%",
+        "estimado": "n.d.",
+        "hora": "6:00"
+      },
+      {
+        "pais": "EE.UU.",
+        "indicador": "PIB, 3a estimación (anualizado)",
+        "periodo": "3T26",
+        "anterior": "4.3%",
+        "anterior_nota": "2a est.",
+        "estimado": "4.3%",
+        "hora": "7:30"
+      },
+      {
+        "pais": "EE.UU.",
+        "indicador": "Ingreso / gasto personal, m/m",
+        "periodo": "Nov",
+        "anterior": "0.7% / 0.3%",
+        "estimado": "0.3% / 0.3%",
+        "hora": "7:30"
+      },
+      {
+        "pais": "EE.UU.",
+        "indicador": "Inflación del gasto de consumo (PCE), m/m",
+        "periodo": "Nov",
+        "anterior": "0.3%",
+        "estimado": "0.0%",
+        "hora": "7:30"
+      },
+      {
+        "pais": "EE.UU.",
+        "indicador": "Demanda de bienes duraderos, m/m",
+        "periodo": "Nov",
+        "anterior": "0.20%",
+        "estimado": "-0.70%",
+        "hora": "7:30"
+      },
+      {
+        "pais": "EE.UU.",
+        "indicador": "Solicitudes de seguro de desempleo",
+        "periodo": "19 dic",
+        "anterior": "181 mil",
+        "estimado": "190 mil",
+        "hora": "7:30"
+      },
+      {
+        "pais": "EE.UU.",
+        "indicador": "Venta de casas nuevas (anualizada)",
+        "periodo": "Nov",
+        "anterior": "701 mil",
+        "estimado": "650 mil",
+        "hora": "9:00"
+      }
+    ]
+  },
+  "reunion": {
+    "cuando": "para mañana",
+    "hora": "9:30 h",
+    "nota": "Horarios habituales de publicación, hora CDMX."
+  },
+  "fuente": "Fuente: Valmex con información de The Conference Board, Fed de Richmond y Banxico (22-dic-2026) y calendario semanal Valmex."
+}
