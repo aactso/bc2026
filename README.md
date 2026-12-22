@@ -19,6 +19,12 @@ bcch/     Banco Central de Chile
 datos/
   Futuros_Peso_FUENTE.xlsx   Posiciones no comerciales en futuros del peso y del euro en el CME (número de contratos) y tipo de cambio, semanal
   Posicionamiento_especulativo_peso_-_16_dic_2026.pptx   Lámina sobre el posicionamiento especulativo en el peso mexicano al 16 de diciembre de 2026
+
+reuniones/   PDF de la reunión diaria de indicadores del equipo de Análisis Económico
+  plantilla/     generador (generar_reunion.py), README con el formato del JSON, ejemplos, fuentes y logotipos
+  datos/         JSON con los datos de cada día
+  reunion-2026-12-21-muestra.pdf   muestra del formato aprobado
+  reunion-2026-12-22.pdf           reunión del martes 22 de diciembre de 2026
 ```
 
 Los archivos se nombran `AAAA-MM-DD_descripcion.pdf`. En el Banco de la República la fecha es la de publicación. En el Banco Central de Chile es la fecha de la reunión. Cada índice CSV tiene la fecha, el tipo de documento, la ruta del archivo y la URL original.

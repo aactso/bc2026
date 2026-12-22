@@ -1,0 +1,147 @@
+{
+  "fecha": "2026-12-21",
+  "mensaje": "La actividad en EE.UU. se expandió por debajo de su tendencia en noviembre, arrastrada por la producción; el ritmo trimestral sigue lejos de una señal de recesión.",
+  "publicaciones": [
+    {
+      "pais": "EE.UU.",
+      "indicador": "Índice de actividad nacional, Fed de Chicago (CFNAI)",
+      "periodo": "Nov",
+      "observado": "-0.15",
+      "estimado": "0.00",
+      "anterior": "0.00",
+      "anterior_nota": "rev. desde -0.06",
+      "sorpresa": "-0.15 pts"
+    }
+  ],
+  "nota_tabla": "Sorpresa = observado − estimado e*/, en puntos porcentuales (pp) para tasas y en puntos (pts) para índices. El CFNAI se expresa en desviaciones estándar respecto a su tendencia; cero equivale al crecimiento promedio histórico.",
+  "temas": [
+    {
+      "indicadores": [
+        {
+          "titulo": "EE.UU. | Actividad nacional (CFNAI), noviembre",
+          "texto": "El índice se ubicó en -0.15 en noviembre, 0.15 pts por debajo de la estimación y del nivel de octubre (revisado al alza desde -0.06). La producción explicó la mayor parte del retroceso (-0.12, desde -0.05) y el empleo pasó a restar (-0.02, desde +0.07). El promedio móvil de tres meses bajó a -0.05."
+        }
+      ],
+      "interpretacion": "La lectura apunta a un crecimiento ligeramente inferior a su tendencia histórica, más que a un deterioro relevante: el promedio trimestral permanece cerca de la neutralidad y lejos del umbral que históricamente anticipa recesiones. La debilidad se concentró en los indicadores de producción y en un menor aporte del mercado laboral, consistente con una moderación gradual del empleo, mientras que consumo y vivienda restaron menos que el mes previo. Para la Fed, el dato no modifica de forma significativa la lectura de crecimiento y refuerza un escenario de enfriamiento ordenado; la atención se trasladará a la inflación del gasto de consumo que se publica el miércoles.",
+      "kpis": [
+        {
+          "etiqueta": "CFNAI",
+          "valor": "-0.15",
+          "nota": "Oct: 0.00"
+        },
+        {
+          "etiqueta": "Promedio 3 meses",
+          "valor": "-0.05",
+          "nota": "Oct: -0.02"
+        },
+        {
+          "etiqueta": "Índice de difusión",
+          "valor": "-0.06",
+          "nota": "Oct: +0.01"
+        },
+        {
+          "etiqueta": "Aporte positivo",
+          "valor": "33 de 85",
+          "nota": "indicadores"
+        }
+      ],
+      "grafica": {
+        "tipo": "barras_h",
+        "titulo": "Contribución por categoría al CFNAI",
+        "unidad": "Desviaciones estándar",
+        "categorias": [
+          "Producción",
+          "Ventas, pedidos\ne inventarios",
+          "Empleo",
+          "Consumo y\nvivienda"
+        ],
+        "series": [
+          {
+            "nombre": "Noviembre",
+            "valores": [
+              -0.12,
+              0.0,
+              -0.02,
+              -0.02
+            ]
+          },
+          {
+            "nombre": "Octubre",
+            "valores": [
+              -0.05,
+              0.04,
+              0.07,
+              -0.06
+            ]
+          }
+        ]
+      },
+      "correlaciones": {
+        "filas": [
+          {
+            "indicador": "CFNAI (nivel)",
+            "variables": [
+              {
+                "nombre": "PIB real EE.UU., var. trim. anualizada",
+                "r": null,
+                "texto_nd": "por calcular"
+              },
+              {
+                "nombre": "Nómina no agrícola, var. mensual",
+                "r": null,
+                "texto_nd": "por calcular"
+              },
+              {
+                "nombre": "PCE subyacente, var. mensual",
+                "r": null,
+                "texto_nd": "por calcular"
+              },
+              {
+                "nombre": "Bono del Tesoro 2 años, cambio mensual",
+                "r": null,
+                "texto_nd": "por calcular"
+              }
+            ]
+          }
+        ],
+        "nota": "Pearson, dic-2021 a nov-2026: 60 obs. mensuales (PIB: 20 trimestrales). Fuente: Fed de Chicago, BEA, BLS y Tesoro. «Por calcular»: dato aún no computado; no se estima."
+      }
+    }
+  ],
+  "siguiente": {
+    "titulo": "Lo que sigue: martes 22 de diciembre",
+    "publicaciones": [
+      {
+        "pais": "EE.UU.",
+        "indicador": "Confianza del consumidor, Conference Board",
+        "periodo": "Dic",
+        "anterior": "103.3",
+        "estimado": "101.5",
+        "hora": "9:00"
+      },
+      {
+        "pais": "EE.UU.",
+        "indicador": "Índice regional de manufacturas, Fed de Richmond",
+        "periodo": "Dic",
+        "anterior": "3",
+        "estimado": "4",
+        "hora": "9:00"
+      },
+      {
+        "pais": "México",
+        "indicador": "Reservas internacionales (Banxico)",
+        "periodo": "18 dic",
+        "anterior": "256,644 mdd",
+        "anterior_nota": "11 dic",
+        "estimado": "n.d.",
+        "hora": "9:00"
+      }
+    ]
+  },
+  "reunion": {
+    "cuando": "para mañana",
+    "hora": "9:30 h",
+    "nota": "Media hora después de la última publicación del día."
+  },
+  "fuente": "Fuente: Valmex con información de la Fed de Chicago (publicado el 21-dic-2026) y calendario semanal Valmex."
+}
